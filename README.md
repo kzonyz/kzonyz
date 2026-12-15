@@ -20,8 +20,6 @@
 └─$ cat sobre_mim.txt
 [+] curioso por tecnologia, segurança e tudo que roda num terminal
 [+] linux · python · javascript · android
-[+] projetos pessoais sempre em andamento
-[+] trilha sonora: séries de hacker, com Mr. Robot no topo
 
 ┌──(kzonyz㉿kali)-[~]
 └─$ nmap -sV kzonyz
